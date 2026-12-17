@@ -1,0 +1,3 @@
+<FilesMatch "^(config\.php|data_mikrotik\.json|.*\.example\..*|.*\.bak|.*\.before_.*)$">
+  Require all denied
+</FilesMatch>

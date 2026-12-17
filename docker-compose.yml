@@ -1,0 +1,11 @@
+services:
+  cek-voucher:
+    image: php:8.2-apache
+    container_name: cek-voucher
+    restart: unless-stopped
+    ports:
+      - "8095:80"
+    volumes:
+      - ./:/var/www/html
+    environment:
+      - TZ=Asia/Jakarta

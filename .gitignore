@@ -1,0 +1,6 @@
+config.php
+data_mikrotik.json
+*.bak
+*.before_*
+*.log
+.env

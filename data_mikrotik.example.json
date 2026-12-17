@@ -1,0 +1,7 @@
+{
+    "admin_pass": "GANTI_DENGAN_HASH_PASSWORD_ADMIN",
+    "host": "IP_MIKROTIK_ANDA",
+    "port": 8728,
+    "user": "USER_API_ANDA",
+    "pass": "PASSWORD_API_ANDA"
+}
